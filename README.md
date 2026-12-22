@@ -3,12 +3,12 @@
 > **全平台一体化 · 100% 私有化部署 · 超低延迟跨平台远程控制与运维平台**  
 > **All-in-One, 100% Self-Hosted, Ultra-Low-Latency Remote Desktop & IT Operations Platform**
 
-[![Version](https://img.shields.io/badge/version-v12.0-blue.svg)](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest)
+[![Version](https://img.shields.io/badge/version-v12.0-blue.svg)](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Kylin%20V10%20%7C%20Android%20%7C%20iOS%20%7C%20Web-brightgreen.svg)](#全平台下载-v120)
-[![Trial](https://img.shields.io/badge/trial-90%20Days%20Free-orange.svg)](#试用与商业授权)
+[![Trial](https://img.shields.io/badge/trial-90%20Days%20Full%20Free-orange.svg)](#试用与商业授权)
 [![License](https://img.shields.io/badge/license-Commercial%20%2F%2090--Day%20Trial-lightgrey.svg)](./LICENSE)
 
-**EdgeSignal Remote** 是一款专为企业 IT 运维、政企信创、工业控制与极客个人打造的新一代**控被控一体化、100% 可私有化部署**的远程控制软件。  
+**EdgeSignal Remote** 是一款专为企业 IT 运维、政企信创、工业控制、工作室与极客个人打造的新一代**控被控一体化、100% 可私有化部署**的远程控制软件。  
 所有安装包**开箱即享 90 天全功能免费试用（不限功能、无需注册、无需连第三方云）**，支持**局域网零配置直连**、**WebRTC P2P UDP 打洞热切**与**多节点高可用私有化中转**，彻底告别公有云限速、高额流量费与数据合规风险。
 
 ---
@@ -89,34 +89,34 @@
 
 ## 全平台下载 (v12.0)
 
-> 前往 [**Releases 发行版页面**](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest) 查看全部文件，或点击下方表格直接下载：
+> 前往 [**Releases 发行版页面**](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest) 查看全部文件，或点击下方表格直接下载：
 
 ### 1. 客户端下载（控制端 + 被控端一体化）
 
 | 平台 | 适用系统 / 架构 | 安装包下载（直链） | 大小 | 说明 |
 | :--- | :--- | :--- | :---: | :--- |
-| **Windows (64位)** | Win7 SP1 ~ Win11 (x64) | [EdgeSignal-Remote-Setup-Win-x64.exe](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-Setup-Win-x64.exe) | 81.6 MB | 推荐：图形化安装向导 |
-| **Windows (64位便携)** | Win7 SP1 ~ Win11 (x64) | [EdgeSignal-Remote-Portable-Win-x64.exe](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-Portable-Win-x64.exe) | 85.4 MB | 免安装绿色单文件版 |
-| **Windows (32位)** | Win7 SP1 ~ Win10 (x86) | [EdgeSignal-Remote-Setup-Win-x86.exe](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-Setup-Win-x86.exe) | 75.8 MB | 32位老旧设备/工控机安装版 |
-| **Windows (32位便携)** | Win7 SP1 ~ Win10 (x86) | [EdgeSignal-Remote-Portable-Win-x86.exe](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-Portable-Win-x86.exe) | 80.0 MB | 32位免安装单文件版 |
-| **macOS (M1~M4)** | macOS 12+ Apple Silicon | [EdgeSignal-Remote-macOS-arm64.zip](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-macOS-arm64.zip) | 37.7 MB | 解压拖入 `/Applications` |
-| **macOS (Intel)** | macOS 12+ Intel x64 | [EdgeSignal-Remote-macOS-x64.zip](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-macOS-x64.zip) | 39.4 MB | 解压拖入 `/Applications` |
-| **Linux / 银河麒麟** | Ubuntu / Debian / UOS / Kylin (x86_64) | [edgesignal-remote_12.0.0_amd64.deb](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/edgesignal-remote_12.0.0_amd64.deb) | 39.5 MB | `.deb` 安装包 |
-| **Linux / 银河麒麟** | 飞腾 / 鲲鹏 / ARM64 (Kylin V10) | [edgesignal-remote_12.0.0_arm64.deb](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/edgesignal-remote_12.0.0_arm64.deb) | 38.0 MB | ARM64 `.deb` 安装包 |
-| **Linux 通用包** | 任意 Linux 发行版 (x86_64 / ARM64) | [linux-x64.tar.gz](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/edgesignal-remote-12.0.0-linux-x64.tar.gz) / [linux-arm64.tar.gz](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/edgesignal-remote-12.0.0-linux-arm64.tar.gz) | ~39 MB | 解压运行 `./install.sh` |
-| **Android** | Android 7.0+ (控制+被控) | [EdgeSignal-Remote-Android.apk](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-Android.apk) | 0.1 MB | 支持手机控电脑 & 电脑控手机 |
-| **iOS (iPhone/iPad)** | iOS 14+ / iPadOS | [iOS.mobileconfig](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-iOS.mobileconfig) / [XcodeSource.zip](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-iOS-XcodeSource.zip) / [生成脚本](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/generate_ios_mobileconfig.ps1) | 0.1 MB | 免签描述文件 + SwiftUI 工程 |
+| **Windows (64位)** | Win7 SP1 ~ Win11 (x64) | [EdgeSignal-Remote-Setup-Win-x64.exe](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-Setup-Win-x64.exe) | 81.6 MB | 推荐：图形化安装向导 |
+| **Windows (64位便携)** | Win7 SP1 ~ Win11 (x64) | [EdgeSignal-Remote-Portable-Win-x64.exe](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-Portable-Win-x64.exe) | 85.4 MB | 免安装绿色单文件版 |
+| **Windows (32位)** | Win7 SP1 ~ Win10 (x86) | [EdgeSignal-Remote-Setup-Win-x86.exe](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-Setup-Win-x86.exe) | 75.8 MB | 32位老旧设备/工控机安装版 |
+| **Windows (32位便携)** | Win7 SP1 ~ Win10 (x86) | [EdgeSignal-Remote-Portable-Win-x86.exe](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-Portable-Win-x86.exe) | 80.0 MB | 32位免安装单文件版 |
+| **macOS (M1~M4)** | macOS 12+ Apple Silicon | [EdgeSignal-Remote-macOS-arm64.zip](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-macOS-arm64.zip) | 37.7 MB | 解压拖入 `/Applications` |
+| **macOS (Intel)** | macOS 12+ Intel x64 | [EdgeSignal-Remote-macOS-x64.zip](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-macOS-x64.zip) | 39.4 MB | 解压拖入 `/Applications` |
+| **Linux / 银河麒麟** | Ubuntu / Debian / UOS / Kylin (x86_64) | [edgesignal-remote_12.0.0_amd64.deb](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/edgesignal-remote_12.0.0_amd64.deb) | 39.5 MB | `.deb` 安装包 |
+| **Linux / 银河麒麟** | 飞腾 / 鲲鹏 / ARM64 (Kylin V10) | [edgesignal-remote_12.0.0_arm64.deb](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/edgesignal-remote_12.0.0_arm64.deb) | 38.0 MB | ARM64 `.deb` 安装包 |
+| **Linux 通用包** | 任意 Linux 发行版 (x86_64 / ARM64) | [linux-x64.tar.gz](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/edgesignal-remote-12.0.0-linux-x64.tar.gz) / [linux-arm64.tar.gz](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/edgesignal-remote-12.0.0-linux-arm64.tar.gz) | ~39 MB | 解压运行 `./install.sh` |
+| **Android** | Android 7.0+ (控制+被控) | [EdgeSignal-Remote-Android.apk](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-Android.apk) | 0.1 MB | 支持手机控电脑 & 电脑控手机 |
+| **iOS (iPhone/iPad)** | iOS 14+ / iPadOS | [iOS.mobileconfig](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-iOS.mobileconfig) / [XcodeSource.zip](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/EdgeSignal-Remote-iOS-XcodeSource.zip) / [生成脚本](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/generate_ios_mobileconfig.ps1) | 0.1 MB | 免签描述文件 + SwiftUI 工程 |
 
 ### 2. 私有化中转服务端下载（跨公网连接时部署）
 
 | 服务器平台 | 适用架构 | 部署包下载（直链） | 大小 |
 | :--- | :--- | :--- | :---: |
-| **Linux / 银河麒麟 (x64)** | Ubuntu / Debian / CentOS / Kylin x86_64 | [edgesignal-relay-linux-x64.tar.gz](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/edgesignal-relay-linux-x64.tar.gz) | 39.5 MB |
-| **Linux / 银河麒麟 (ARM64)** | 飞腾 / 鲲鹏 / ARM64 | [edgesignal-relay-linux-arm64.tar.gz](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/edgesignal-relay-linux-arm64.tar.gz) | 38.0 MB |
-| **Windows Server (x64)** | Windows Server 2016/2019/2022 | [edgesignal-relay-win-x64.zip](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/edgesignal-relay-win-x64.zip) | 40.1 MB |
+| **Linux / 银河麒麟 (x64)** | Ubuntu / Debian / CentOS / Kylin x86_64 | [edgesignal-relay-linux-x64.tar.gz](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/edgesignal-relay-linux-x64.tar.gz) | 39.5 MB |
+| **Linux / 银河麒麟 (ARM64)** | 飞腾 / 鲲鹏 / ARM64 | [edgesignal-relay-linux-arm64.tar.gz](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/edgesignal-relay-linux-arm64.tar.gz) | 38.0 MB |
+| **Windows Server (x64)** | Windows Server 2016/2019/2022 | [edgesignal-relay-win-x64.zip](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/edgesignal-relay-win-x64.zip) | 40.1 MB |
 
 ### 3. 完整性校验与代码签名公钥
-- [SHA256SUMS.txt](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/SHA256SUMS.txt) | [SHA256SUMS.txt.p7s](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/SHA256SUMS.txt.p7s) | [W_LEI-CodeSign-Public.cer](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases/latest/download/W_LEI-CodeSign-Public.cer)
+- [SHA256SUMS.txt](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/SHA256SUMS.txt) | [SHA256SUMS.txt.p7s](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/SHA256SUMS.txt.p7s) | [W_LEI-CodeSign-Public.cer](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases/latest/download/W_LEI-CodeSign-Public.cer)
 - 验签方法与安全说明见 [SECURITY.md](./SECURITY.md)
 
 ---
@@ -160,10 +160,10 @@ sudo RELAY_PORT=8080 \
 - **纯离线 ECDSA P-256 硬件绑定商业授权**：
   - 90 天期满后远程转发自动暂停，管理后台与历史账号数据完整保留；
   - 授权码采用非对称数字签名严格绑定目标计算机/服务器硬件指纹（自动剔除 Docker/VMware/VPN 等虚拟网卡），支持 **100% 纯内网离线激活**（`ES2-...` 授权码或 `.eslic` 文件导入），无需连接外网授权服务器；
-  - 支持 **30 天 / 90 天 / 1 年 / 2 年 / 3 年 / 自定义期限** 或 **永久买断**，支持企业私有化部署协助、OEM 白标定制及大客户批量采购。
+  - 支持 **30 天 / 90 天 / 1 年 / 2 年 / 3 年 / 自定义期限** 或 **永久买断**，支持企业私有化部署协助、OEM 白标定制与大客户批量采购。
 
 ### 授权购买 / 技术支持 / 商务合作
 - 官方邮箱：`247767189@qq.com` / `dfmcwlcn@gmail.com`
-- 反馈 Bug 与功能建议：欢迎直接在本仓库提交 [**Issues**](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/issues)
+- 反馈 Bug 与功能建议：欢迎提交 [**Issues**](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/issues)
 
 > 觉得好用的话，欢迎点亮右上角 **Star ⭐** 支持作者持续更新！
