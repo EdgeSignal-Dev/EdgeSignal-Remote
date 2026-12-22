@@ -1,0 +1,32 @@
+EdgeSignal Remote 软件许可与商业授权协议 (End-User License Agreement)
+
+Copyright (c) 2026 EdgeSignal Remote / W_LEI. All Rights Reserved.
+
+本软件（包括但不限于 EdgeSignal Remote 客户端、edgesignal-relay 私有化中转服务端、移动端安装包、配置文件及相关文档，统称“本软件”）为专有商业软件，非开源软件。下载、安装、部署或使用本软件即表示您同意遵守以下条款：
+
+1. 免费试用授权 (90-Day Free Evaluation)
+   - 任何个人、团队或组织均可免费下载并在自有设备上部署本软件。
+   - 本软件自首次运行/部署之日起提供 90 天全功能免费试用，用于功能评估、内网测试与非侵权用途。
+
+2. 商业授权 (Commercial License)
+   - 90 天免费试用期届满后，如需继续使用本软件的远程控制或中转服务，必须通过官方渠道购买正式商业授权码（支持按期限或永久买断）。
+   - 商业授权码与目标计算机硬件指纹绑定，仅限在授权范围内的设备使用，未经书面许可不得跨机复用或转让。
+   - 授权购买与商务联系：247767189@qq.com / dfmcwlcn@gmail.com
+
+3. 使用限制 (Restrictions)
+   未经著作权人明确书面授权，您不得：
+   - 对本软件的二进制程序、脚本或授权校验机制进行反编译、反汇编、逆向工程、破解、绕过试用期或篡改授权限制；
+   - 去除或修改本软件的版权标识、数字签名或商标信息后进行二次打包、转售、出租或冒充自有产品分发；
+   - 将本软件用于任何未经被控设备所有者明确授权的非法入侵、监控或其他违反适用法律法规的活动。
+
+4. 免责声明 (Disclaimer of Warranty)
+   本软件按“现状”（"AS IS"）提供。在法律允许的最大范围内，作者不对因网络环境、第三方系统变更、不当配置或不可抗力导致的间接损失或数据丢失承担赔偿责任。使用前请做好关键业务数据备份，并确保私有化部署环境符合所在组织的安全合规要求。
+
+---
+
+English Summary:
+EdgeSignal Remote is proprietary commercial software (All Rights Reserved).
+- You are granted a free 90-day full-featured evaluation license for testing and evaluation.
+- Continued use after 90 days requires purchasing a valid hardware-bound commercial license via 247767189@qq.com or dfmcwlcn@gmail.com.
+- Reverse engineering, decompilation, license bypass, unauthorized redistribution, or resale without prior written permission is strictly prohibited.
+- The software is provided "AS IS", without warranty of any kind.
