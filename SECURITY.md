@@ -10,7 +10,7 @@ EdgeSignal Remote 采用 **100% 私有化架构**：
 
 ## 2. 安装包 SHA-256 哈希校验
 
-请务必从本仓库官方 [**Releases**](https://github.com/dfmcwlcn-star/EdgeSignal-Remote/releases) 下载安装包，并与同版本发布的 `SHA256SUMS.txt` 核对哈希值，确保文件未被篡改。
+请务必从本仓库官方 [**Releases**](https://github.com/EdgeSignal-Dev/EdgeSignal-Remote/releases) 下载安装包，并与同版本发布的 `SHA256SUMS.txt` 核对哈希值，确保文件未被篡改。
 
 ### Windows (PowerShell)
 ```powershell
